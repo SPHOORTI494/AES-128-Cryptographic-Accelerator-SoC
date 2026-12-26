@@ -1,0 +1,19 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== LOAD SKY130HD TECHNOLOGY =====
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+===== LOAD DETAILED ROUTE CHECKPOINT =====
+
+===== CHECK DIODE LIBRARY CELL =====
+_80d107fd7c510000_p_LibertyCell
+
+===== CHECK ANTENNA REPAIR OPTIONS =====
+repair_antennas diode_cell [-iterations iterations] [-ratio_margin ratio_margin]
+   [-jumper_only] [-diode_only] [-allow_congestion] 
+
+===== PRECHECK COMPLETED =====

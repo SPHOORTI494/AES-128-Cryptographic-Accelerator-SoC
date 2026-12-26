@@ -1,0 +1,81 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== OPENROAD REPAIR COMMANDS =====
+Available repair commands:
+repair_antennas repair_pdn_vias repair_design repair_tie_fanout repair_timing repair_clock_inverters repair_clock_nets
+
+===== repair_design HELP =====
+repair_design [-max_wire_length max_wire_length] [-max_utilization util]
+   [-slew_margin slack_margin] [-cap_margin cap_margin] [-buffer_gain gain]
+   [-pre_placement] [-match_cell_footprint] [-reroute] [-verbose] 
+
+===== repair_timing HELP =====
+repair_timing [-setup] [-hold] [-recover_power percent_of_paths_with_slack]
+   [-setup_margin setup_margin] [-hold_margin hold_margin]
+   [-slack_margin slack_margin] [-libraries libs] [-allow_setup_violations]
+   [-sequence move_list] [-phases phases] [-path_group path_group]
+   [-skip_pin_swap] [-skip_gate_cloning] [-skip_size_down] [-skip_buffering]
+   [-skip_buffer_removal] [-skip_buffer_to_inverters] [-skip_last_gasp]
+   [-skip_vt_swap] [-skip_crit_vt_swap] [-skip_crpr]
+   [-repair_tns tns_end_percent] [-max_passes passes]
+   [-max_iterations iterations] [-max_buffer_percent buffer_percent]
+   [-max_utilization util] [-match_cell_footprint]
+   [-max_repairs_per_pass max_repairs_per_pass] [-verbose] 
+  -setup  Apply to setup checks.
+  -hold  Apply to hold checks.
+
+===== PARASITIC ESTIMATION HELP =====
+estimate_parasitics -placement|-global_routing [-spef_file filename] 
+
+===== TIMING CHECK HELP =====
+report_check_types [-scenes scenes] [-violators] [-verbose]
+   [-format slack_only|end] [-max_delay] [-min_delay] [-recovery] [-removal]
+   [-clock_gating_setup] [-clock_gating_hold] [-max_slew] [-min_slew]
+   [-max_fanout] [-min_fanout] [-max_capacitance] [-min_capacitance]
+   [-min_pulse_width] [-min_period] [-max_skew] [-net net]
+   [-max_count max_count] [-digits digits] [-no_line_splits] [> filename]
+   [>> filename] 
+  The report_check_types command reports the slack for each type of timing and
+  design rule constraint. The keyword options allow a subset of the constraint
+  types to be reported.
+  -scenes  Report checks for some scenes. The default value is all scenes.
+  -violators  Report all violated timing and design rule constraints.
+  -verbose  Use a verbose output format.
+  -format  slack_only: Report the minimum slack for each timing check. end:
+    Report the endpoint for each check.
+  -max_delay  Report setup and max delay path delay constraints.
+  -min_delay  Report hold and min delay path delay constraints.
+  -recovery  Report asynchronous recovery checks.
+  -removal  Report asynchronous removal checks.
+  -clock_gating_setup  Report gated clock enable setup checks.
+  -clock_gating_hold  Report gated clock hold setup checks.
+  -max_slew  Report max transition design rule checks.
+  -min_slew  Report min slew design rule checks.
+  -max_fanout  Report max fanout design rule checks.
+  -min_fanout  Report min fanout design rule checks.
+  -max_capacitance  Report max capacitance design rule checks.
+  -min_capacitance  Report min capacitance design rule checks.
+  -min_pulse_width  Report min pulse width design rule checks.
+  -min_period  Report min period design rule checks.
+  -max_skew  Report max skew design rule checks.
+  -net  Report checks on this net.
+  -max_count  Maximum number of checks to report.
+  -digits  Number of digits to print after the decimal point.
+  -no_line_splits  Do not split long lines into multiple lines.
+
+===== NET REPORT HELP =====
+report_net [-scene scene] [-digits digits] net_path [> filename] [>> filename] 
+  Report the connections and capacitance of a net.
+  -scene  Restrict the command to one scene.
+  -digits  Number of digits to print after the decimal point.
+
+===== PLACEMENT HELP =====
+detailed_placement [-max_displacement disp|{disp_x disp_y}]
+   [-disallow_one_site_gaps] [-incremental] [-report_file_name file_name]
+   [-use_diamond_legalizer] [-site_search_window sites]
+   [-row_search_window rows] [-drc_penalty penalty] [-disable_window_extension]
+   [-quiet] 
+  -quiet  Do not report an error if no objects match.

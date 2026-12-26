@@ -1,0 +1,39 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== STAGE 1: LOAD SKY130HD LIBERTY =====
+
+===== STAGE 2: LOAD VERIFIED E1 DATABASE =====
+
+===== STAGE 3: LOAD AES SDC =====
+
+===== STAGE 4: LOAD SKY130HD RC SETTINGS =====
+
+===== STAGE 5: CHECK RECOGNIZED CLOCK =====
+Clock object: _c00de5bfb3520000_p_Clock
+Clock                   Period          Waveform
+----------------------------------------------------
+clk                      20.00        0.00     10.00
+
+===== STAGE 6: COUNT CLOCKED REGISTERS =====
+Clocked register count: 745
+
+===== STAGE 7: CHECK CTS COMMAND OPTIONS =====
+clock_tree_synthesis [-wire_unit unit] [-buf_list buflist] [-root_buf buf]
+   [-clk_nets nets] [-tree_buf buf] [-distance_between_buffers]
+   [-branching_point_buffers_distance] [-clustering_exponent]
+   [-clustering_unbalance_ratio] [-sink_clustering_size]
+   [-sink_clustering_max_diameter] [-macro_clustering_size]
+   [-macro_clustering_max_diameter] [-sink_clustering_enable] [-balance_levels]
+   [-sink_clustering_levels levels] [-num_static_layers]
+   [-sink_clustering_buffer] [-obstruction_aware] [-no_obstruction_aware]
+   [-apply_ndr strategy] [-sink_buffer_max_cap_derate] [-dont_use_dummy_load]
+   [-delay_buffer_derate] [-library] [-repair_clock_nets] [-no_insertion_delay] 
+
+
+===== STAGE 8: CHECK CLOCK INVERTER REPAIR OPTIONS =====
+repair_clock_inverters 
+
+===== READ-ONLY CTS INSPECTION COMPLETED =====

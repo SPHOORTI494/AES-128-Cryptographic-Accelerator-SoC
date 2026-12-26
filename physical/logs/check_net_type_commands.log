@@ -1,0 +1,31 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== NET TYPE COMMAND AVAILABILITY =====
+set_net_type : 
+set_net_signal_type : 
+set_signal_type : 
+set_db : 
+remove_net : 
+delete_net : delete_net
+
+===== RELATED COMMANDS =====
+assign_ground_net
+assign_power_net
+delete_net
+focus_net
+generate_ram_netlist
+get_net
+get_nets
+make_net
+repair_clock_nets
+report_floating_nets
+report_net
+report_overdriven_nets
+resynth_genetic
+set_ideal_network
+set_nets_to_route
+set_pdnsim_net_voltage
+write_artnet_spec

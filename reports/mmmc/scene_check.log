@@ -1,0 +1,160 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+========================================
+COMMAND: define_scene
+========================================
+define_scene name [-mode mode_name]
+   [-liberty liberty_files | -liberty_min liberty_min_files -liberty_max liberty_max_files]
+   [-spef spef_file | -spef_min spef_min_file -spef_max spef_max_file] 
+  The define_scene command defines a scene for a mode (SDC), liberty files and
+  spef parasitics. Define scenes after reading Liberty libraries and SPEF
+  parasitics.
+
+  Liberty files are specified with the name of the Liberty library or the
+  filename of the Liberty file. If a filename is used, it must be the same as
+  the filename used to read the library with read_liberty.
+
+  Use get_scenes to find defined scenes.
+  -mode  The SDC mode to use. Defaults to the current mode.
+  -liberty  Liberty library name or filename used with read_liberty.
+  -liberty_min  Min-delay Liberty library name or filename.
+  -liberty_max  Max-delay Liberty library name or filename.
+  -spef  SPEF parasitics name from read_spef -name.
+  -spef_min  Min-delay SPEF parasitics name.
+  -spef_max  Max-delay SPEF parasitics name.
+
+
+========================================
+COMMAND: define_mode
+========================================
+[WARNING STA-0160] no commands match 'define_mode'.
+
+
+========================================
+COMMAND: define_corners
+========================================
+define_corners corner1 [corner2] ... 
+  The define_corners command is deprecated. Use define_scene instead. It is
+  supported for compatibility with older scripts that define analysis corners
+  before read_liberty, but should not be used with MCMM flows.
+
+
+========================================
+COMMAND: current_scene
+========================================
+[WARNING STA-0160] no commands match 'current_scene'.
+
+
+========================================
+COMMAND: current_mode
+========================================
+[WARNING STA-0160] no commands match 'current_mode'.
+
+
+========================================
+COMMAND: report_checks
+========================================
+report_checks [-from from_list|-rise_from from_list|-fall_from from_list]
+   [-through through_list|-rise_through through_list|-fall_through through_list]
+   [-to to_list|-rise_to to_list|-fall_to to_list] [-unconstrained]
+   [-path_delay min|min_rise|min_fall|max|max_rise|max_fall|min_max]
+   [-scenes scenes] [-group_path_count path_count]
+   [-endpoint_path_count path_count] [-unique_paths_to_endpoint]
+   [-unique_edges_to_endpoint] [-slack_max slack_max] [-slack_min slack_min]
+   [-sort_by_slack] [-path_group group_name]
+   [-format full|full_clock|full_clock_expanded|short|end|slack_only|summary|json]
+   [-fields capacitance|slew|fanout|input_pin|net|src_attr|variation]
+   [-digits digits] [-no_line_splits] [> filename] [>> filename] 
+  The report_checks command reports paths in the design. Paths are reported in
+  groups by capture clock, unclocked path delays, gated clocks and
+  unconstrained.
+
+  See set_false_path for a description of allowed from_list, through_list and
+  to_list objects.
+  -from  Report paths from a list of clocks, instances, ports, register clock
+    pins, or latch data pins.
+  -rise_from  Report paths from the rising edge of clocks, instances, ports,
+    register clock pins, or latch data pins.
+  -fall_from  Report paths from the falling edge of clocks, instances, ports,
+    register clock pins, or latch data pins.
+  -through  Report paths through a list of instances, pins or nets.
+  -rise_through  Report rising paths through a list of instances, pins or nets.
+  -fall_through  Report falling paths through a list of instances, pins or
+    nets.
+  -to  Report paths to a list of clocks, instances, ports or pins.
+  -rise_to  Report rising paths to a list of clocks, instances, ports or pins.
+  -fall_to  Report falling paths to a list of clocks, instances, ports or pins.
+  -unconstrained  Report unconstrained paths also. The unconstrained path group
+    is not reported without this option.
+  -path_delay  min: Report min path (hold) checks. min_rise: Report min path
+    (hold) checks for rising endpoints. min_fall: Report min path (hold) checks
+    for falling endpoints. max: Report max path (setup) checks. max_rise:
+    Report max path (setup) checks for rising endpoints. max_fall: Report max
+    path (setup) checks for falling endpoints. min_max: Report min and max path
+    (setup and hold) checks.
+  -scenes  Report paths for these scenes. The default is all scenes.
+  -group_path_count  path_count: The number of paths to report in each path
+    group. The default is 1.
+  -endpoint_path_count  endpoint_path_count: The number of paths to report for
+    each endpoint. The default is 1.
+  -unique_paths_to_endpoint  When multiple paths to an endpoint are specified
+    with -endpoint_path_count, many of the paths may differ only in the
+    rise/fall edges of the pins in the paths. With this option only the worst
+    path through the set of pins is reported.
+  -unique_edges_to_endpoint  When multiple paths to an endpoint are specified
+    with -endpoint_path_count, conditional timing arcs result in paths that go
+    through the same pins and rise/fall edges. With this option only the worst
+    path through the set of pins and rise/fall edges is reported.
+  -slack_max  Only report paths with less slack than max_slack.
+  -slack_min  Only report paths with more slack than min_slack.
+  -sort_by_slack  Sort paths by slack rather than slack grouped by path group.
+  -path_group  List of path groups to report. The default is to report all path
+    groups.
+  -format  end: Report path ends in one line with delay, required time and
+    slack. full: Report path start and end points and the path. This is the
+    default path type. full_clock: Report path start and end points, the path,
+    and the source and target clock paths. full_clock_expanded: Report path
+    start and end points, the path, and the source and target clock paths. If
+    the clock is generated and propagated, the path from the clock source pin
+    is also reported. short: Report only path start and end points. summary:
+    Report only path ends with delay. json: Report in json format. -fields is
+    ignored.
+  -fields  List of
+    capacitance|slew|input_pins|hierarchical_pins|net|fanout|src_attr|variation
+  -digits  Number of digits to print after the decimal point.
+  -no_line_splits  Do not split long lines into multiple lines.
+
+
+========================================
+COMMAND: report_worst_slack
+========================================
+report_worst_slack [-min] [-max] [-digits digits] 
+  Report the worst slack in the design.
+  -min  Apply to minimum (hold) analysis.
+  -max  Apply to maximum (setup) analysis.
+  -digits  Number of digits to print after the decimal point.
+
+
+========================================
+COMMAND: report_tns
+========================================
+report_tns [-min] [-max] [-digits digits] 
+  Report the total negative slack.
+  -min  Apply to minimum (hold) analysis.
+  -max  Apply to maximum (setup) analysis.
+  -digits  Number of digits to print after the decimal point.
+
+
+========================================
+COMMAND: report_wns
+========================================
+report_wns [-min] [-max] [-digits digits] 
+  Report the worst negative slack. If the worst slack is positive, zero is
+  reported.
+  -min  Apply to minimum (hold) analysis.
+  -max  Apply to maximum (setup) analysis.
+  -digits  Number of digits to print after the decimal point.
+

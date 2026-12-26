@@ -1,0 +1,15 @@
+place_pin -pin_name {clk} -layer met2 -location {159.85 0.245}
+place_pin -pin_name {led_busy} -layer met2 -location {60.03 479.955}
+place_pin -pin_name {led_data[0]} -layer met2 -location {168.13 479.955}
+place_pin -pin_name {led_data[1]} -layer met2 -location {204.01 479.955}
+place_pin -pin_name {led_data[2]} -layer met2 -location {239.89 479.955}
+place_pin -pin_name {led_data[3]} -layer met2 -location {276.23 479.955}
+place_pin -pin_name {led_data[4]} -layer met2 -location {312.11 479.955}
+place_pin -pin_name {led_data[5]} -layer met2 -location {347.99 479.955}
+place_pin -pin_name {led_data[6]} -layer met2 -location {383.87 479.955}
+place_pin -pin_name {led_data[7]} -layer met2 -location {420.21 479.955}
+place_pin -pin_name {led_done} -layer met2 -location {95.91 479.955}
+place_pin -pin_name {led_error} -layer met2 -location {131.79 479.955}
+place_pin -pin_name {rst_n} -layer met2 -location {319.93 0.245}
+place_pin -pin_name {uart_rx_pin} -layer met3 -location {0.4 239.7}
+place_pin -pin_name {uart_tx_pin} -layer met3 -location {479.8 239.7}

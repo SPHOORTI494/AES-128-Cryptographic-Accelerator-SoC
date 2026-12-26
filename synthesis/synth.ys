@@ -1,0 +1,23 @@
+read_verilog aes_soc.v
+
+hierarchy -check -top aes_soc
+
+synth -top aes_soc -noabc
+
+dfflibmap -liberty /sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+abc -liberty /sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+read_liberty -lib /sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+clean
+
+check
+
+stat -liberty /sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+write_verilog -noattr output/aes_soc_netlist.v
+
+write_json output/aes_soc_netlist.json
+
+tee -o reports/aes_synthesis_report.txt stat -liberty /sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib

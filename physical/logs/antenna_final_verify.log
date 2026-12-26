@@ -1,0 +1,22 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== LOAD LIBERTY =====
+
+===== LOAD FINAL DETAILED-ROUTE DATABASE =====
+
+===== CHECK PLACEMENT =====
+
+===== CHECK VDD POWER GRID =====
+[INFO PSM-0040] All shapes on net VDD are connected.
+
+===== CHECK VSS POWER GRID =====
+[INFO PSM-0040] All shapes on net VSS are connected.
+
+===== CHECK ANTENNA VIOLATIONS =====
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+
+===== FINAL VERIFICATION COMPLETED =====

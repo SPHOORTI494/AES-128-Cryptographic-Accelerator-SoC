@@ -1,0 +1,8 @@
+Clock clk
+   0.67 source latency _0960_/CLK ^
+  -0.70 target latency u_aes/_2891_/CLK ^
+  -0.20 clock uncertainty
+   0.00 CRPR
+--------------
+  -0.23 hold skew
+

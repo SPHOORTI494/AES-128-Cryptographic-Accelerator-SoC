@@ -1,0 +1,102 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+===== PARASITIC ANNOTATION =====
+Found 44 unannotated drivers.
+Found 0 partially unannotated drivers.
+
+===== SETUP =====
+worst slack max 10.06
+tns max 0.00
+
+===== HOLD =====
+worst slack min 0.16
+tns min 0.00
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: u_aes/_2826_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (propagated)
+   2.0000    2.0000 ^ input external delay
+   0.0000    2.0000 ^ rst_n (in)
+   0.7504    2.7504 ^ fanout144/X (sky130_fd_sc_hd__buf_2)
+   1.8178    4.5682 ^ fanout143/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.0217    4.5898 ^ u_aes/_2826_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             4.5898   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.6662   20.6662   clock network delay (propagated)
+  -0.2000   20.4662   clock uncertainty
+   0.0000   20.4662   clock reconvergence pessimism
+            20.4662 ^ u_aes/_2826_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.1916   20.2746   library recovery time
+            20.2746   data required time
+-------------------------------------------------------------
+            20.2746   data required time
+            -4.5898   data arrival time
+-------------------------------------------------------------
+            15.6847   slack (MET)
+
+
+Startpoint: u_aes/_3052_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u_aes/_2802_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.6804    0.6804   clock network delay (propagated)
+   0.0000    0.6804 ^ u_aes/_3052_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.5235    1.2038 ^ u_aes/_3052_/Q (sky130_fd_sc_hd__dfrtp_1)
+   1.2658    2.4696 ^ u_aes/u_key_expand/sb2/fanout69/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   1.8402    4.3098 ^ u_aes/u_key_expand/sb2/fanout68/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   1.3282    5.6380 v u_aes/u_key_expand/sb2/_357_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.4980    6.1360 v u_aes/u_key_expand/sb2/_581_/X (sky130_fd_sc_hd__a21o_1)
+   0.2143    6.3503 ^ u_aes/u_key_expand/sb2/_708_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.1059    6.4562 v u_aes/u_key_expand/sb2/_709_/Y (sky130_fd_sc_hd__a21oi_1)
+   1.6107    8.0668 ^ u_aes/u_key_expand/sb2/_717_/Y (sky130_fd_sc_hd__o32ai_1)
+   0.4282    8.4951 v u_aes/u_key_expand/_120_/X (sky130_fd_sc_hd__xor2_1)
+   0.2956    8.7907 v u_aes/u_key_expand/_121_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.7043    9.4949 ^ u_aes/u_key_expand/_190_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.2070    9.7019 v u_aes/u_key_expand/_209_/X (sky130_fd_sc_hd__xor2_1)
+   0.2514    9.9533 v u_aes/u_enc_round/u_add/_111_/X (sky130_fd_sc_hd__xor2_1)
+   0.3405   10.2938 v u_aes/_2245_/X (sky130_fd_sc_hd__a221o_1)
+   0.0001   10.2939 v u_aes/_2802_/D (sky130_fd_sc_hd__dfrtp_1)
+            10.2939   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.6727   20.6727   clock network delay (propagated)
+  -0.2000   20.4727   clock uncertainty
+   0.0000   20.4727   clock reconvergence pessimism
+            20.4727 ^ u_aes/_2802_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.1167   20.3560   library setup time
+            20.3560   data required time
+-------------------------------------------------------------
+            20.3560   data required time
+           -10.2939   data arrival time
+-------------------------------------------------------------
+            10.0621   slack (MET)
+
+
+
+===== POWER (SPEF parasitics) =====
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.51e-03   3.08e-07   1.04e-08   1.51e-03  49.7%
+Combinational          1.60e-06   2.93e-05   2.46e-08   3.10e-05   1.0%
+Clock                  8.75e-04   6.16e-04   1.24e-09   1.49e-03  49.2%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+Pad                    0.00e+00   0.00e+00   0.00e+00   0.00e+00   0.0%
+----------------------------------------------------------------
+Total                  2.38e-03   6.46e-04   3.62e-08   3.03e-03 100.0%
+                          78.7%      21.3%       0.0%

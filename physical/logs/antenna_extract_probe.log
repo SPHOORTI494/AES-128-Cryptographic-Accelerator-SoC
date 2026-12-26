@@ -1,0 +1,21 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== EXTRACT PARASITICS COMMAND =====
+extract_parasitics [-ext_model_file filename] [-corner cornerIndex]
+   [-corner_cnt count] [-max_res ohms] [-coupling_threshold fF]
+   [-debug_net_id id] [-dbg dbg_num ] [-lef_res] [-lef_rc] [-cc_model track]
+   [-context_depth depth] [-no_merge_via_res] [-skip_over_cell ] [-version] 
+
+
+===== SETUP EXTRACTION MODEL COMMANDS =====
+define_process_corner [-ext_model_index index] filename 
+
+define_rcx_corners [-corner_list cornerList] 
+
+set_wire_rc [-clock] [-signal] [-data] [-layers layers] [-layer layer]
+   [-h_resistance h_res] [-h_capacitance h_cap] [-v_resistance v_res]
+   [-v_capacitance v_cap] [-resistance res] [-capacitance cap] [-corner corner]
+   [-tech tech] [-redistribution_layer] 

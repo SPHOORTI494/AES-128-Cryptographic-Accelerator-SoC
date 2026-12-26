@@ -1,0 +1,8 @@
+Clock clk
+   0.71 source latency u_aes/_2884_/CLK ^
+  -0.67 target latency u_aes/_2992_/CLK ^
+   0.20 clock uncertainty
+   0.00 CRPR
+--------------
+   0.23 setup skew
+

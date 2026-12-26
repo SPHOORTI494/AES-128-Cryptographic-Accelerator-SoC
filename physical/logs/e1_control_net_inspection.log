@@ -1,0 +1,123 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== E1 CONTROL NET _0396_ =====
+Net u_aes/_0396_
+ Pin capacitance: 0.0282-0.0310
+ Wire capacitance: 0.0212-0.0212
+ Total capacitance: 0.0494-0.0521
+ Number of drivers: 1
+ Number of loads: 13
+ Number of pins: 14
+
+Driver pins
+ u_aes/_2325_/Y output (sky130_fd_sc_hd__o21ai_1) (215, 374)
+
+Load pins
+ u_aes/_2592_/B input (sky130_fd_sc_hd__nor2_1) 0.0022-0.0025 (228, 347)
+ u_aes/_2593_/A1 input (sky130_fd_sc_hd__a31oi_1) 0.0022-0.0024 (227, 347)
+ u_aes/_2624_/B input (sky130_fd_sc_hd__nor2_1) 0.0022-0.0025 (233, 338)
+ u_aes/_2625_/A1 input (sky130_fd_sc_hd__a31oi_1) 0.0022-0.0024 (230, 341)
+ u_aes/_2628_/B input (sky130_fd_sc_hd__nor2_1) 0.0022-0.0025 (246, 360)
+ u_aes/_2629_/A1 input (sky130_fd_sc_hd__a31oi_1) 0.0022-0.0024 (243, 360)
+ u_aes/_2656_/B input (sky130_fd_sc_hd__nor2_1) 0.0022-0.0025 (224, 298)
+ u_aes/_2657_/A1 input (sky130_fd_sc_hd__a31oi_1) 0.0022-0.0024 (222, 298)
+ u_aes/_2661_/A1 input (sky130_fd_sc_hd__a31oi_1) 0.0022-0.0024 (242, 311)
+ u_aes/fanout17/A input (sky130_fd_sc_hd__clkdlybuf4s50_1) 0.0021-0.0023 (182, 276)
+ u_aes/fanout18/A input (sky130_fd_sc_hd__clkdlybuf4s50_1) 0.0021-0.0023 (218, 271)
+ u_aes/fanout19/A input (sky130_fd_sc_hd__clkbuf_2) 0.0021-0.0023 (173, 374)
+ u_aes/fanout22/A input (sky130_fd_sc_hd__clkdlybuf4s50_1) 0.0021-0.0023 (254, 371)
+
+
+===== E1 CONTROL NET _0392_ =====
+Net u_aes/_0392_
+ Pin capacitance: 0.0021-0.0023
+ Wire capacitance: 0.0010-0.0010
+ Total capacitance: 0.0031-0.0033
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ u_aes/_2321_/Y output (sky130_fd_sc_hd__nand2b_1) (205, 379)
+
+Load pins
+ u_aes/fanout40/A input (sky130_fd_sc_hd__clkdlybuf4s50_1) 0.0021-0.0023 (213, 385)
+
+
+===== E1 NEW CRITICAL SETUP PATH =====
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: u_aes/_2810_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   2.0000    2.0000 ^ input external delay
+   0.0000    2.0000 ^ rst_n (in)
+   0.6425    2.6425 ^ fanout144/X (sky130_fd_sc_hd__buf_2)
+   1.6444    4.2869 ^ fanout143/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.0037    4.2907 ^ u_aes/_2810_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             4.2907   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.0000   20.0000   clock network delay (ideal)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+            19.8000 ^ u_aes/_2810_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.1629   19.6371   library recovery time
+            19.6371   data required time
+-------------------------------------------------------------
+            19.6371   data required time
+            -4.2907   data arrival time
+-------------------------------------------------------------
+            15.3464   slack (MET)
+
+
+Startpoint: u_aes/_3052_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u_aes/_2802_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ u_aes/_3052_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.3951    0.3951 ^ u_aes/_3052_/Q (sky130_fd_sc_hd__dfrtp_1)
+   1.0253    1.4204 ^ u_aes/u_key_expand/sb2/fanout69/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   1.5298    2.9502 ^ u_aes/u_key_expand/sb2/fanout68/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.9885    3.9387 v u_aes/u_key_expand/sb2/_357_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.3978    4.3365 v u_aes/u_key_expand/sb2/_581_/X (sky130_fd_sc_hd__a21o_1)
+   0.1809    4.5174 ^ u_aes/u_key_expand/sb2/_708_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.0935    4.6109 v u_aes/u_key_expand/sb2/_709_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.8697    5.4806 ^ u_aes/u_key_expand/sb2/_717_/Y (sky130_fd_sc_hd__o32ai_1)
+   0.2802    5.7608 v u_aes/u_key_expand/_120_/X (sky130_fd_sc_hd__xor2_1)
+   0.2342    5.9950 v u_aes/u_key_expand/_121_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.4480    6.4429 ^ u_aes/u_key_expand/_190_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.2480    6.6910 ^ u_aes/u_key_expand/_209_/X (sky130_fd_sc_hd__xor2_1)
+   0.1359    6.8269 v u_aes/u_enc_round/u_add/_111_/X (sky130_fd_sc_hd__xor2_1)
+   0.3219    7.1488 v u_aes/_2245_/X (sky130_fd_sc_hd__a221o_1)
+   0.0000    7.1488 v u_aes/_2802_/D (sky130_fd_sc_hd__dfrtp_1)
+             7.1488   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.0000   20.0000   clock network delay (ideal)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+            19.8000 ^ u_aes/_2802_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.1290   19.6710   library setup time
+            19.6710   data required time
+-------------------------------------------------------------
+            19.6710   data required time
+            -7.1488   data arrival time
+-------------------------------------------------------------
+            12.5222   slack (MET)
+
+
+
+===== E1 INSPECTION COMPLETED =====

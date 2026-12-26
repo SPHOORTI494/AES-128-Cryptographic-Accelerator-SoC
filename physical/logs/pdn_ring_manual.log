@@ -1,0 +1,14 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[WARNING ODB-0229] Error: library (sky130_fd_sc_hd) already exists
+[WARNING ODB-0229] Error: library (sky130_fd_sc_hd_merged) already exists
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_1).
+[WARNING PDN-1051] No instances found for grid (CORE_macro_grid_2).
+
+===== GENERATING AES POWER RING AND MESH =====
+[INFO PDN-0001] Inserting grid: grid
+[INFO PDN-0500] Runtime: 0.05s
+
+===== PDN RING GENERATION COMPLETED =====

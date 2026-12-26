@@ -1,0 +1,30 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== STAGE 1: LOAD SKY130HD LIBERTY =====
+
+===== STAGE 2: LOAD ORIGINAL GLOBAL-ROUTE DATABASE =====
+
+===== STAGE 3: VERIFY ORPHANED NET =====
+Net u_tx/one_
+ Pin capacitance: 0.00
+ Wire capacitance: 0.00
+ Total capacitance: 0.00
+ Number of drivers: 0
+ Number of loads: 0
+ Number of pins: 0
+
+
+===== STAGE 4: DELETE ZERO-CONNECTIVITY NET =====
+
+===== STAGE 5: VERIFY DELETION =====
+[WARNING STA-0361] net 'u_tx/one_' not found.
+PASS: u_tx/one_ successfully removed.
+
+===== STAGE 6: SAVE REPAIRED DATABASE =====
+
+===== STAGE 7: EXPORT REPAIRED DEF =====
+
+===== GLOBAL-ROUTE ORPHAN REPAIR COMPLETED =====

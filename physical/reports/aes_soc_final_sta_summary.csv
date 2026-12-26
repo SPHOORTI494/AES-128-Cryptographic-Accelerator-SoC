@@ -1,0 +1,5 @@
+Metric,Value,Unit,Status
+Setup WNS,10.6900,ns,PASS
+Setup TNS,0.0000,ns,PASS
+Hold WNS,0.1600,ns,PASS
+Hold TNS,0.0000,ns,PASS

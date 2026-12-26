@@ -1,0 +1,137 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== STAGE 1: LOAD SKY130HD LIBERTY =====
+
+===== STAGE 2: LOAD VERIFIED E1 DATABASE =====
+
+===== STAGE 3: LOAD AES SDC =====
+
+===== STAGE 4: LOAD SKY130HD RC SETTINGS =====
+
+===== STAGE 5: REPAIR CLOCK INVERTERS =====
+
+===== STAGE 6: RUN CLOCK TREE SYNTHESIS =====
+[INFO CTS-0050] Root buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0051] Sink buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0052] The following clock buffers will be used for CTS:
+                    sky130_fd_sc_hd__clkbuf_1
+                    sky130_fd_sc_hd__clkbuf_2
+                    sky130_fd_sc_hd__clkbuf_4
+                    sky130_fd_sc_hd__clkbuf_8
+                    sky130_fd_sc_hd__clkbuf_16
+[INFO CTS-0049] Characterization buffer is sky130_fd_sc_hd__clkbuf_16.
+[INFO CTS-0007] Net "clk" found for clock "clk".
+[INFO CTS-0010]  Clock net "clk" has 745 sinks.
+[INFO CTS-0008] TritonCTS found 1 clock nets.
+[INFO CTS-0097] Characterization used 5 buffer(s) types.
+[INFO CTS-0201] 0 blockages from hard placement blockages and placed macros will be used.
+[INFO CTS-0027] Generating H-Tree topology for net clk.
+[INFO CTS-0028]  Total number of sinks: 745.
+[INFO CTS-0030]  Number of static layers: 0.
+[INFO CTS-0020]  Wire segment unit: 13600  dbu (13 um).
+[INFO CTS-0023]  Original sink region: [(83985, 148180), (373785, 395820)].
+[INFO CTS-0024]  Normalized sink region: [(6.17537, 10.8956), (27.4842, 29.1044)].
+[INFO CTS-0025]     Width:  21.3088.
+[INFO CTS-0026]     Height: 18.2088.
+ Level 1
+    Direction: Horizontal
+    Sinks per sub-region: 373
+    Sub-region size: 10.6544 X 18.2088
+[INFO CTS-0034]     Segment length (rounded): 6.
+ Level 2
+    Direction: Vertical
+    Sinks per sub-region: 187
+    Sub-region size: 10.6544 X 9.1044
+[INFO CTS-0034]     Segment length (rounded): 4.
+ Level 3
+    Direction: Horizontal
+    Sinks per sub-region: 94
+    Sub-region size: 5.3272 X 9.1044
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 4
+    Direction: Vertical
+    Sinks per sub-region: 47
+    Sub-region size: 5.3272 X 4.5522
+[INFO CTS-0034]     Segment length (rounded): 2.
+ Level 5
+    Direction: Horizontal
+    Sinks per sub-region: 24
+    Sub-region size: 2.6636 X 4.5522
+[INFO CTS-0034]     Segment length (rounded): 1.
+ Level 6
+    Direction: Vertical
+    Sinks per sub-region: 12
+    Sub-region size: 2.6636 X 2.2761
+[INFO CTS-0034]     Segment length (rounded): 1.
+[INFO CTS-0038]  Stop criterion found. Sink region hpwl is smaller than max wirelength (1911.535 um) and max number of sinks is 15.
+[INFO CTS-0035]  Number of sinks covered: 745.
+[INFO CTS-0018]     Created 81 clock buffers.
+[INFO CTS-0012]     Minimum number of buffers in the clock path: 3.
+[INFO CTS-0013]     Maximum number of buffers in the clock path: 3.
+[INFO CTS-0015]     Created 81 clock nets.
+[INFO CTS-0016]     Fanout distribution for the current clock = 5:1, 6:5, 7:2, 8:6, 9:6, 10:5, 11:10, 12:7, 13:3, 14:2, 15:5, 16:4, 17:3, 18:4, 21:1..
+[INFO CTS-0017]     Max level of the clock tree: 6.
+[INFO CTS-0098] Clock net "clk"
+[INFO CTS-0099]  Sinks 789
+[INFO CTS-0100]  Leaf buffers 0
+[INFO CTS-0101]  Average sink wire length 499.50 um
+[INFO CTS-0102]  Path depth 3 - 3
+[INFO CTS-0207]  Dummy loads inserted 44
+[INFO CTS-0500] Runtime: 2.57s
+
+===== STAGE 7: LEGALIZE CTS INSERTED CELLS =====
+[INFO DPL-0006] Core area: 210201.60 um^2
+[INFO DPL-0007] Movable instances area: 88722.59 um^2
+[INFO DPL-0008] Fixed instances area within core: 3509.62 um^2
+[INFO DPL-0009] Utilization: 43.9%
+[INFO DPL-0005] Diamond search max displacement: +/- 500 sites horizontally, +/- 100 rows vertically.
+[INFO DPL-1102] Legalizing using negotiation legalizer.
+[INFO DPL-1103] Negotiation base search window: +/-20 sites horizontally, +/-5 rows vertically 
+	Automatic search window extension enabled.
+	Search window extendable up to the max displacement cap of +/-500 sites, +/-100 rows near walls.
+[INFO DPL-1104] NegotiationLegalizer DRC penalty: 5.
+[INFO DPL-0392] Negotiation cell height distribution (1 unique row-count(s)):
+[INFO DPL-0393]   height 1 row(s): 14170 cells
+          |      Total |  Illegal |  Illegal
+Iteration | Violations |    Cells |    Sites
+---------------------------------------------
+        0 |       1603 |       209 |      1394
+        1 |        527 |        75 |       452
+        2 |        232 |        28 |       204
+        3 |         94 |        10 |        84
+        4 |         29 |         5 |        24
+        5 |          0 |         0 |         0
+Negotiation phase 1 converged at iteration 5.
+[INFO DPL-0500] Runtime: 0.17s
+Detailed Placement Analysis
+---------------------------------
+legalizer            negotiation
+total moves                3420
+total displacement       1659.2 u
+average displacement        0.1 u
+max displacement           14.9 u
+original HPWL          284876.1 u
+legalized HPWL         286017.9 u
+delta HPWL                    0 %
+
+
+===== STAGE 8: CHECK PLACEMENT LEGALITY =====
+
+===== STAGE 9: SET PROPAGATED CLOCKS =====
+
+===== STAGE 10: ESTIMATE PLACEMENT PARASITICS =====
+
+===== STAGE 11: SAVE CTS DATABASE =====
+
+===== STAGE 12: GENERATE CTS REPORT =====
+
+===== STAGE 13: REPORT CLOCK SKEW =====
+
+===== STAGE 14: REPORT SETUP PATHS =====
+
+===== STAGE 15: REPORT HOLD PATHS =====
+
+===== CTS FLOW COMPLETED =====

@@ -1,0 +1,20 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== LOAD SKY130HD TECHNOLOGY =====
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+===== LOAD DETAILED ROUTE CHECKPOINT =====
+
+===== APPLY EXISTING POWER CONNECTION RULES =====
+
+===== BASELINE ANTENNA CHECK =====
+[INFO ANT-0002] Found 17 net violations.
+[INFO ANT-0001] Found 17 pin violations.
+
+===== SAVE SEPARATE PRE-REPAIR CHECKPOINT =====
+
+===== TRIAL SETUP COMPLETED =====

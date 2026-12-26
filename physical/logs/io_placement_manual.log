@@ -1,0 +1,39 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+======================================
+AES-128 CORRECTED I/O PLACEMENT
+======================================
+
+BOTTOM EDGE: met2
+[INFO PPL-0070] Pin clk placed at (159.85um, 0.24um) instead of (160.00um, 0.00um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin rst_n placed at (319.93um, 0.24um) instead of (320.00um, 0.00um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+
+LEFT EDGE: met3
+[INFO PPL-0070] Pin uart_rx_pin placed at (0.40um, 239.70um) instead of (0.00um, 240.00um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+
+RIGHT EDGE: met3
+[INFO PPL-0070] Pin uart_tx_pin placed at (479.80um, 239.70um) instead of (480.20um, 240.00um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+
+TOP EDGE: met2
+[INFO PPL-0070] Pin led_busy placed at (60.03um, 479.95um) instead of (60.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_done placed at (95.91um, 479.95um) instead of (96.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_error placed at (131.79um, 479.95um) instead of (132.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[0] placed at (168.13um, 479.95um) instead of (168.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[1] placed at (204.01um, 479.95um) instead of (204.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[2] placed at (239.89um, 479.95um) instead of (240.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[3] placed at (276.23um, 479.95um) instead of (276.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[4] placed at (312.11um, 479.95um) instead of (312.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[5] placed at (347.99um, 479.95um) instead of (348.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[6] placed at (383.87um, 479.95um) instead of (384.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+[INFO PPL-0070] Pin led_data[7] placed at (420.21um, 479.95um) instead of (420.00um, 480.20um). Pin was snapped to a routing track, to the manufacturing grid or moved away from blocked region.
+
+======================================
+CORRECTED I/O PLACEMENT FINISHED
+Expected total pins: 15
+Bottom: 2 | Left: 1 | Right: 1 | Top: 11
+Bottom/Top layer: met2
+Left/Right layer: met3
+======================================

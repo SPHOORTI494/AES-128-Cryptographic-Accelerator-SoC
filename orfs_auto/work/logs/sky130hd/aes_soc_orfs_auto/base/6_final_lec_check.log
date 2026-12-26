@@ -1,0 +1,85 @@
+[2026-12-13 19:50:02.437] [miter_logger] [info] MiterStrategy::run starting
+[2026-12-13 19:50:02.437] [miter_logger] [info] Collecting POs for design 0: aes_soc
+
+[2026-12-13 19:50:02.491] [miter_logger] [info] Collected 748 PIs for design 0
+
+[2026-12-13 19:50:02.491] [miter_logger] [info] Collected 2247 POs for design 0
+
+[2026-12-13 19:50:02.491] [miter_logger] [info] design 0 PI summary by model/term (748 total terminals, 5 unique rows):
+| Model                    | Term        | Count |
+|--------------------------|-------------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | Q           |   731 |
+| sky130_fd_sc_hd__dfstp_2 | Q           |    14 |
+| aes_soc                  | clk         |     1 |
+| aes_soc                  | rst_n       |     1 |
+| aes_soc                  | uart_rx_pin |     1 |
+
+[2026-12-13 19:50:02.491] [miter_logger] [info] design 0 PO summary by model/term (2247 total terminals, 11 unique rows):
+| Model                    | Term        | Count |
+|--------------------------|-------------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | CLK         |   731 |
+| sky130_fd_sc_hd__dfrtp_1 | D           |   731 |
+| sky130_fd_sc_hd__dfrtp_1 | RESET_B     |   731 |
+| sky130_fd_sc_hd__dfstp_2 | CLK         |    14 |
+| sky130_fd_sc_hd__dfstp_2 | D           |    14 |
+| sky130_fd_sc_hd__dfstp_2 | SET_B       |    14 |
+| aes_soc                  | led_data    |     8 |
+| aes_soc                  | led_busy    |     1 |
+| aes_soc                  | led_done    |     1 |
+| aes_soc                  | led_error   |     1 |
+| aes_soc                  | uart_tx_pin |     1 |
+
+[2026-12-13 19:50:02.492] [miter_logger] [info] Collecting POs for design 1: aes_soc
+
+[2026-12-13 19:50:02.531] [miter_logger] [info] size of common inputs: 748
+[2026-12-13 19:50:02.531] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-13 19:50:02.531] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-13 19:50:02.531] [miter_logger] [info] Collected 748 PIs for design 1
+
+[2026-12-13 19:50:02.531] [miter_logger] [info] Collected 2247 POs for design 1
+
+[2026-12-13 19:50:02.531] [miter_logger] [info] design 1 PI summary by model/term (748 total terminals, 6 unique rows):
+| Model                    | Term        | Count |
+|--------------------------|-------------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | Q           |   730 |
+| sky130_fd_sc_hd__dfstp_2 | Q           |    14 |
+| aes_soc                  | clk         |     1 |
+| aes_soc                  | rst_n       |     1 |
+| aes_soc                  | uart_rx_pin |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | Q           |     1 |
+
+[2026-12-13 19:50:02.531] [miter_logger] [info] design 1 PO summary by model/term (2247 total terminals, 14 unique rows):
+| Model                    | Term        | Count |
+|--------------------------|-------------|-------|
+| sky130_fd_sc_hd__dfrtp_1 | CLK         |   730 |
+| sky130_fd_sc_hd__dfrtp_1 | D           |   730 |
+| sky130_fd_sc_hd__dfrtp_1 | RESET_B     |   730 |
+| sky130_fd_sc_hd__dfstp_2 | CLK         |    14 |
+| sky130_fd_sc_hd__dfstp_2 | D           |    14 |
+| sky130_fd_sc_hd__dfstp_2 | SET_B       |    14 |
+| aes_soc                  | led_data    |     8 |
+| aes_soc                  | led_busy    |     1 |
+| aes_soc                  | led_done    |     1 |
+| aes_soc                  | led_error   |     1 |
+| aes_soc                  | uart_tx_pin |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | CLK         |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | D           |     1 |
+| sky130_fd_sc_hd__dfrtp_2 | RESET_B     |     1 |
+
+[2026-12-13 19:50:02.531] [miter_logger] [info] normalizeInputs: starting
+[2026-12-13 19:50:02.532] [miter_logger] [info] size of common inputs: 748
+[2026-12-13 19:50:02.532] [miter_logger] [info] size of diff0 inputs: 0
+[2026-12-13 19:50:02.532] [miter_logger] [info] size of diff1 inputs: 0
+[2026-12-13 19:50:02.532] [miter_logger] [info] normalizeOutputs: starting
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of common outputs: 2247
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of diff0 outputs: 0
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of diff1 outputs: 0
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of PIs in circuit 0: 748
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of PIs in circuit 1: 748
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of POs in circuit 0: 2247
+[2026-12-13 19:50:02.533] [miter_logger] [info] size of POs in circuit 1: 2247
+[2026-12-13 19:50:02.784] [miter_logger] [info] Building miter expression
+[2026-12-13 19:50:02.784] [miter_logger] [info] Finished building miter expression
+[2026-12-13 19:50:02.784] [miter_logger] [info] Starting solver
+[2026-12-13 19:50:02.784] [miter_logger] [info] SAT solver finished: UNSAT
+[2026-12-13 19:50:02.784] [miter_logger] [info] Circuits are IDENTICAL

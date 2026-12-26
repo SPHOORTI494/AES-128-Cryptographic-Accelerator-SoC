@@ -1,0 +1,26 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== LOAD SKY130HD TECHNOLOGY =====
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd.tlef, created 13 layers, 25 vias
+[INFO ODB-0227] LEF file: /sky130hd/lef/sky130_fd_sc_hd_merged.lef, created 441 library cells
+
+===== LOAD PRE-REPAIR CHECKPOINT =====
+
+===== INSERT ANTENNA DIODES =====
+[INFO GRT-0012] Found 17 antenna violations.
+[INFO DPL-0501] Legalized with 0 moves: displacement total 0.0 u, max 0.0 u; HPWL 286041.8 -> 286041.8 u (+0.0 %).
+[INFO DPL-0500] Runtime: 0.04s
+[INFO GRT-0015] Inserted 17 diodes.
+
+===== REAPPLY POWER CONNECTIONS =====
+
+===== CHECK ANTENNA VIOLATIONS AFTER REPAIR =====
+[INFO ANT-0002] Found 0 net violations.
+[INFO ANT-0001] Found 0 pin violations.
+
+===== SAVE REPAIRED DATABASE =====
+
+===== ANTENNA REPAIR TRIAL COMPLETED =====

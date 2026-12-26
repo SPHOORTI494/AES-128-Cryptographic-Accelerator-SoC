@@ -1,0 +1,72 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+[INFO ORD-0030] Using 12 thread(s).
+read_liberty /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+read_db /work/AES_RTL2GDS/orfs_auto/work/results/sky130hd/aes_soc_orfs_auto/base/6_1_fill.odb
+read_sdc /work/AES_RTL2GDS/orfs_auto/work/results/sky130hd/aes_soc_orfs_auto/base/6_1_fill.sdc
+source /OpenROAD-flow-scripts/flow/platforms/sky130hd/setRC.tcl
+write_db /work/AES_RTL2GDS/orfs_auto/work/results/sky130hd/aes_soc_orfs_auto/base/6_final.odb
+write_sdc -no_timestamp /work/AES_RTL2GDS/orfs_auto/work/results/sky130hd/aes_soc_orfs_auto/base/6_final.sdc
+Deleted 0 routing obstructions
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+Warning: master sky130_ef_sc_hd__decap_12 has signal pins but no liberty cell
+Elapsed time: 0:01.00[h:]min:sec. CPU time: user 1.09 sys 0.04 (113%). Peak memory: 102208KB.
+Global output passed lec test
+[INFO RCX-0431] Defined process_corner X with ext_model_index 0
+[INFO RCX-0029] Defined extraction corner X
+[INFO RCX-0435] Reading extraction model file /OpenROAD-flow-scripts/flow/platforms/sky130hd/rcx_patterns.rules ...
+[INFO RCX-0436] RC segment generation aes_soc (max_merge_res 50.0) ...
+[INFO RCX-0040] Final 68944 rc segments
+[INFO RCX-0439] Coupling Cap extraction aes_soc ...
+[INFO RCX-0440] Coupling threshhold is 0.1000 fF, coupling capacitance less than 0.1000 fF will be grounded.
+[INFO RCX-0442] 52% of 146761 wires extracted
+[INFO RCX-0442] 100% of 146761 wires extracted
+[INFO RCX-0045] Extract 13734 nets, 82663 rsegs, 82663 caps, 186998 ccs
+[INFO RCX-0443] 13734 nets finished
+[INFO PSM-0040] All shapes on net VDD are connected.
+########## IR report #################
+Net              : VDD
+Corner           : default
+Total power      : 3.16e-03 W
+Supply voltage   : 1.80e+00 V
+Worstcase voltage: 1.80e+00 V
+Average voltage  : 1.80e+00 V
+Average IR drop  : 2.88e-06 V
+Worstcase IR drop: 7.06e-05 V
+Percentage drop  : 0.00 %
+######################################
+[INFO PSM-0040] All shapes on net VSS are connected.
+########## IR report #################
+Net              : VSS
+Corner           : default
+Total power      : 3.16e-03 W
+Supply voltage   : 0.00e+00 V
+Worstcase voltage: 6.50e-05 V
+Average voltage  : 2.70e-06 V
+Average IR drop  : 2.70e-06 V
+Worstcase IR drop: 6.50e-05 V
+Percentage drop  : 0.00 %
+######################################
+Cell type report:                       Count        Area
+  Fill cell                             20335   102973.76
+  Tap cell                               2805     3509.62
+  Antenna cell                              6       15.01
+  Clock buffer                             99     2169.58
+  Timing Repair Buffer                    472     3578.43
+  Inverter                                190      713.18
+  Clock inverter                           41      629.35
+  Sequential cell                         745    18661.65
+  Multi-Input combinational cell        12229    77951.01
+  Total                                 36922   210201.60
+Report metrics stage 6, finish...
+
+==========================================================================
+finish report_design_area
+--------------------------------------------------------------------------
+Design area 107228 um^2 51% utilization.
+Elapsed time: 0:09.45[h:]min:sec. CPU time: user 12.01 sys 1.27 (140%). Peak memory: 426832KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+6_report                             1        1     1.13       99 N/A

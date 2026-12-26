@@ -1,0 +1,37 @@
+DBU: 0.0009999999999999998
+Top cells: ['aes_soc']
+Total cell definitions: 102
+Top: aes_soc
+Bounding box (um): 480.2 x 480.2
+ERROR: Signal number: 11
+Address: 0xa9
+Program Version: KLayout 0.29.1 (2025-02-22 rLatestSourcePackage)
+
+Backtrace:
+/usr/lib/klayout/libklayout_lay.so.0 +0x2aa65b lay::enable_signal_handler_gui(bool) [??:?]
+/lib/x86_64-linux-gnu/libc.so.6 +0x458d0 __restore_rt [libc_sigaction.c:?]
+/lib/x86_64-linux-gnu/libpython3.13.so.1.0 +0x283ac8 PyErr_Restore [??:?]
+/lib/x86_64-linux-gnu/libpython3.13.so.1.0 +0x165750 PyObject_VisitManagedDict [??:?]
+/lib/x86_64-linux-gnu/libpython3.13.so.1.0 +0x19b122 PyType_GenericAlloc [??:?]
+/lib/x86_64-linux-gnu/libpython3.13.so.1.0 +0x28c8f6 PyErr_FormatUnraisable [??:?]
+/lib/x86_64-linux-gnu/libpython3.13.so.1.0 +0x28e05e PyGC_Collect [??:?]
+/lib/x86_64-linux-gnu/libpython3.13.so.1.0 +0x404eeb _Py_Get_Getpath_CodeObject [??:?]
+/usr/lib/klayout/libklayout_pya.so.0 +0x4ea95 pya::PythonInterpreter::~PythonInterpreter() [??:?]
+/usr/lib/klayout/libklayout_pya.so.0 +0x4eab5 pya::PythonInterpreter::~PythonInterpreter() [??:?]
+/usr/lib/klayout/libklayout_lay.so.0 +0x15248f lay::ApplicationBase::shutdown() [??:?]
+/usr/lib/klayout/libklayout_lay.so.0 +0x161085 lay::NonGuiApplication::~NonGuiApplication() [??:?]
+/usr/lib/klayout/libklayout_lay.so.0 +0x161139 non-virtual thunk to lay::NonGuiApplication::~NonGuiApplication() [??:?]
+/usr/lib/klayout/klayout +0x54ad ?? [??:0]
+/usr/lib/klayout/libklayout_rba.so.0 +0x2a1f4 rba::RubyInterpreter::eval_string(char const*, char const*, int, int) [??:?]
+/lib/x86_64-linux-gnu/libruby-3.3.so.3.3 +0x2f5dfa rb_error_arity [??:?]
+/lib/x86_64-linux-gnu/libruby-3.3.so.3.3 +0x3088b4 rb_check_funcall [??:?]
+/lib/x86_64-linux-gnu/libruby-3.3.so.3.3 +0x30f291 rb_check_funcall [??:?]
+/lib/x86_64-linux-gnu/libruby-3.3.so.3.3 +0x1075ec rb_check_copyable [??:?]
+/lib/x86_64-linux-gnu/libruby-3.3.so.3.3 +0x10b183 ruby_run_node [??:?]
+/usr/lib/klayout/libklayout_rba.so.0 +0x2ae9d rba::RubyInterpreter::initialize(int&, char**, int (*)(int&, char**)) [??:?]
+/usr/lib/klayout/klayout +0x43df ?? [??:0]
+/lib/x86_64-linux-gnu/libc.so.6 +0x2a578 __libc_start_call_main [libc_start_call_main.h:74]
+/lib/x86_64-linux-gnu/libc.so.6 +0x2a63b call_init [libc-start.c:128]
+/usr/lib/klayout/klayout +0x4ca5 ?? [??:0]
+
+Crash log written to /home/sphoorti/.klayout/klayout_crash.log

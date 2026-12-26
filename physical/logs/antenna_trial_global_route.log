@@ -1,0 +1,73 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== STAGE 1: LOAD SKY130HD LIBERTY =====
+
+===== STAGE 2: LOAD ANTENNA-REPAIRED DATABASE =====
+
+===== STAGE 3: LOAD TIMING CONSTRAINTS =====
+
+===== STAGE 4: LOAD SKY130HD RC PARAMETERS =====
+
+===== STAGE 5: CONFIGURE ROUTING LAYERS =====
+
+===== STAGE 6: RUN GLOBAL ROUTING =====
+[INFO GRT-0020] Min routing layer: met1
+[INFO GRT-0021] Max routing layer: met5
+[INFO GRT-0022] Global adjustment: 0%
+[INFO GRT-0023] Grid origin: (0, 0)
+[INFO GRT-0088] Layer li1     Track-Pitch = 0.4600  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met1    Track-Pitch = 0.3400  line-2-Via Pitch: 0.3400
+[INFO GRT-0088] Layer met2    Track-Pitch = 0.4600  line-2-Via Pitch: 0.3500
+[INFO GRT-0088] Layer met3    Track-Pitch = 0.6800  line-2-Via Pitch: 0.6150
+[INFO GRT-0088] Layer met4    Track-Pitch = 0.9200  line-2-Via Pitch: 1.0400
+[INFO GRT-0088] Layer met5    Track-Pitch = 3.4000  line-2-Via Pitch: 3.1100
+[INFO GRT-0003] Macros: 0
+[INFO GRT-0004] Blockages: 10979
+[INFO GRT-0019] Found 82 clock nets.
+[INFO GRT-0001] Minimum degree: 3
+[INFO GRT-0002] Maximum degree: 49
+
+[INFO GRT-0053] Routing resources analysis:
+          Routing      Original      Derated      Resource
+Layer     Direction    Resources     Resources    Reduction (%)
+---------------------------------------------------------------
+li1        Vertical            0             0          0.00%
+met1       Horizontal      43592         33141          23.97%
+met2       Vertical        40476         30648          24.28%
+met3       Horizontal      37956         28938          23.76%
+met4       Vertical        27462         19923          27.45%
+met5       Horizontal       6590          4760          27.77%
+---------------------------------------------------------------
+
+[INFO GRT-0197] Via related to pin nodes: 176
+[INFO GRT-0198] Via related Steiner nodes: 3
+[INFO GRT-0199] Via filling finished.
+[INFO GRT-0111] Final number of vias: 230
+[INFO GRT-0112] Final usage 3D: 1378
+
+[INFO GRT-0096] Final congestion report:
+Layer         Resource        Demand        Usage (%)    Max H / Max V / Total Congestion
+---------------------------------------------------------------------------------------
+li1                  0             0            0.00%             0 /  0 /  0
+met1             33141           314            0.95%             0 /  0 /  0
+met2             30648           227            0.74%             0 /  0 /  0
+met3             28938            30            0.10%             0 /  0 /  0
+met4             19923           117            0.59%             0 /  0 /  0
+met5              4760             0            0.00%             0 /  0 /  0
+---------------------------------------------------------------------------------------
+Total           117410           688            0.59%             0 /  0 /  0
+
+[INFO GRT-0018] Total wirelength: 4754 um
+[INFO GRT-0014] Routed nets: 17
+[INFO GRT-0303] Global routing runtime = 00:00:00
+
+===== STAGE 7: ESTIMATE PARASITICS =====
+
+===== STAGE 8: SAVE GLOBAL ROUTE DATABASE =====
+
+===== STAGE 9: EXPORT GLOBAL ROUTE DEF =====
+
+===== ANTENNA TRIAL GLOBAL ROUTING COMPLETED =====

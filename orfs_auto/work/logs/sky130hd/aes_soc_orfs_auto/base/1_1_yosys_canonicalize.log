@@ -1,0 +1,43 @@
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+Using ABC speed script.
+1. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+2. Executing Liberty frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+3. Executing Verilog-2005 frontend: /work/AES_RTL2GDS/aes_soc.v
+4. Executing Verilog-2005 frontend: /OpenROAD-flow-scripts/flow/platforms/sky130hd/cells_clkgate_hd.v
+5. Executing HIERARCHY pass (managing design hierarchy).
+6. Executing AST frontend in derive mode using pre-parsed AST for module `\aes_soc'.
+6.1. Analyzing design hierarchy..
+6.2. Executing AST frontend in derive mode using pre-parsed AST for module `\aes_core'.
+6.3. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_tx'.
+6.4. Executing AST frontend in derive mode using pre-parsed AST for module `\uart_rx'.
+6.5. Analyzing design hierarchy..
+6.6. Executing AST frontend in derive mode using pre-parsed AST for module `\aes_enc_round'.
+6.7. Executing AST frontend in derive mode using pre-parsed AST for module `\key_expand'.
+6.8. Analyzing design hierarchy..
+6.9. Executing AST frontend in derive mode using pre-parsed AST for module `\aes_sbox'.
+6.10. Executing AST frontend in derive mode using pre-parsed AST for module `\add_round_key'.
+6.11. Executing AST frontend in derive mode using pre-parsed AST for module `\mix_columns'.
+6.12. Executing AST frontend in derive mode using pre-parsed AST for module `\shift_rows'.
+6.13. Executing AST frontend in derive mode using pre-parsed AST for module `\sub_bytes'.
+6.14. Analyzing design hierarchy..
+6.15. Executing AST frontend in derive mode using pre-parsed AST for module `\mix_column'.
+6.16. Analyzing design hierarchy..
+6.17. Executing AST frontend in derive mode using pre-parsed AST for module `\gf_mult3'.
+6.18. Executing AST frontend in derive mode using pre-parsed AST for module `\gf_mult2'.
+6.19. Analyzing design hierarchy..
+6.20. Analyzing design hierarchy..
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Warning: Ignoring module aes_sbox because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\uart_rx\BAUD_DIV=s32'00000000000000000000000110110010 because it contains processes (run 'proc' command first).
+Warning: Ignoring module $paramod\uart_tx\BAUD_DIV=s32'00000000000000000000000110110010 because it contains processes (run 'proc' command first).
+Warning: Ignoring module aes_core because it contains processes (run 'proc' command first).
+Warning: Ignoring module aes_soc because it contains processes (run 'proc' command first).
+8. Executing RTLIL backend.
+Warnings: 5 unique messages, 5 total
+End of script. Logfile hash: 384b0cbadd, time: 0.15s, user: 0.10s, system: 0.03s, MEM: 56.24 MB peak
+Yosys 0.68+post (git sha1 UNKNOWN, Release, GNU /usr/local/bin/wrapped-cc/g++ 11.4.0)
+Time spent: 73% 4x read_liberty (0 sec), 9% 4x read_verilog (0 sec), ...
+Elapsed time: 0:00.15[h:]min:sec. CPU time: user 0.12 sys 0.03 (96%). Peak memory: 60344KB.
+Log                    Ext     Elapsed      CPU     CPU/ Peak Mem sha1sum
+                                     s        s  Elapsed       MB [0:10)
+1_1_yosys_canonicalize .rtlil        0        0     1.00       58 3bbd6f37c9

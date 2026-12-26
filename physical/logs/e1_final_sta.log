@@ -1,0 +1,156 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+========================================
+ E1: INDEPENDENT POST-REPAIR STA
+========================================
+
+===== 1. LOAD LIBERTY =====
+
+===== 2. LOAD REPAIRED DATABASE =====
+
+===== 3. LOAD SDC =====
+
+===== 4. ESTIMATE PLACEMENT PARASITICS =====
+
+===== 5. SETUP TIMING =====
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: u_aes/_2810_ (recovery check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   2.0000    2.0000 ^ input external delay
+   0.0000    2.0000 ^ rst_n (in)
+   0.6425    2.6425 ^ fanout144/X (sky130_fd_sc_hd__buf_2)
+   1.6444    4.2869 ^ fanout143/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.0037    4.2907 ^ u_aes/_2810_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             4.2907   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.0000   20.0000   clock network delay (ideal)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+            19.8000 ^ u_aes/_2810_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.1629   19.6371   library recovery time
+            19.6371   data required time
+-------------------------------------------------------------
+            19.6371   data required time
+            -4.2907   data arrival time
+-------------------------------------------------------------
+            15.3464   slack (MET)
+
+
+Startpoint: u_aes/_3052_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u_aes/_2802_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ u_aes/_3052_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.3951    0.3951 ^ u_aes/_3052_/Q (sky130_fd_sc_hd__dfrtp_1)
+   1.0253    1.4204 ^ u_aes/u_key_expand/sb2/fanout69/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   1.5298    2.9502 ^ u_aes/u_key_expand/sb2/fanout68/X (sky130_fd_sc_hd__clkdlybuf4s50_1)
+   0.9885    3.9387 v u_aes/u_key_expand/sb2/_357_/Y (sky130_fd_sc_hd__clkinv_1)
+   0.3978    4.3365 v u_aes/u_key_expand/sb2/_581_/X (sky130_fd_sc_hd__a21o_1)
+   0.1809    4.5174 ^ u_aes/u_key_expand/sb2/_708_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.0935    4.6109 v u_aes/u_key_expand/sb2/_709_/Y (sky130_fd_sc_hd__a21oi_1)
+   0.8697    5.4806 ^ u_aes/u_key_expand/sb2/_717_/Y (sky130_fd_sc_hd__o32ai_1)
+   0.2802    5.7608 v u_aes/u_key_expand/_120_/X (sky130_fd_sc_hd__xor2_1)
+   0.2342    5.9950 v u_aes/u_key_expand/_121_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.4480    6.4429 ^ u_aes/u_key_expand/_190_/Y (sky130_fd_sc_hd__xnor2_1)
+   0.2480    6.6910 ^ u_aes/u_key_expand/_209_/X (sky130_fd_sc_hd__xor2_1)
+   0.1359    6.8269 v u_aes/u_enc_round/u_add/_111_/X (sky130_fd_sc_hd__xor2_1)
+   0.3219    7.1488 v u_aes/_2245_/X (sky130_fd_sc_hd__a221o_1)
+   0.0000    7.1488 v u_aes/_2802_/D (sky130_fd_sc_hd__dfrtp_1)
+             7.1488   data arrival time
+
+  20.0000   20.0000   clock clk (rise edge)
+   0.0000   20.0000   clock network delay (ideal)
+  -0.2000   19.8000   clock uncertainty
+   0.0000   19.8000   clock reconvergence pessimism
+            19.8000 ^ u_aes/_2802_/CLK (sky130_fd_sc_hd__dfrtp_1)
+  -0.1290   19.6710   library setup time
+            19.6710   data required time
+-------------------------------------------------------------
+            19.6710   data required time
+            -7.1488   data arrival time
+-------------------------------------------------------------
+            12.5222   slack (MET)
+
+
+worst slack max 12.52
+tns max 0.00
+
+===== 6. HOLD TIMING =====
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: u_aes/_2816_ (removal check against rising-edge clock clk)
+Path Group: asynchronous
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   2.0000    2.0000 ^ input external delay
+   0.0000    2.0000 ^ rst_n (in)
+   0.0178    2.0178 ^ u_aes/_2816_/RESET_B (sky130_fd_sc_hd__dfrtp_1)
+             2.0178   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.2000    0.2000   clock uncertainty
+   0.0000    0.2000   clock reconvergence pessimism
+             0.2000 ^ u_aes/_2816_/CLK (sky130_fd_sc_hd__dfrtp_1)
+   0.3054    0.5054   library removal time
+             0.5054   data required time
+-------------------------------------------------------------
+             0.5054   data required time
+            -2.0178   data arrival time
+-------------------------------------------------------------
+             1.5124   slack (MET)
+
+
+Startpoint: u_rx/_285_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: u_rx/_286_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+    Delay      Time   Description
+-------------------------------------------------------------
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.0000    0.0000 ^ u_rx/_285_/CLK (sky130_fd_sc_hd__dfstp_2)
+   0.3356    0.3356 v u_rx/_285_/Q (sky130_fd_sc_hd__dfstp_2)
+   0.0000    0.3356 v u_rx/_286_/D (sky130_fd_sc_hd__dfstp_2)
+             0.3356   data arrival time
+
+   0.0000    0.0000   clock clk (rise edge)
+   0.0000    0.0000   clock network delay (ideal)
+   0.2000    0.2000   clock uncertainty
+   0.0000    0.2000   clock reconvergence pessimism
+             0.2000 ^ u_rx/_286_/CLK (sky130_fd_sc_hd__dfstp_2)
+  -0.0109    0.1891   library hold time
+             0.1891   data required time
+-------------------------------------------------------------
+             0.1891   data required time
+            -0.3356   data arrival time
+-------------------------------------------------------------
+             0.1465   slack (MET)
+
+
+worst slack min 0.15
+
+===== 7. ELECTRICAL VIOLATIONS =====
+
+========================================
+ INDEPENDENT E1 STA COMPLETED
+========================================

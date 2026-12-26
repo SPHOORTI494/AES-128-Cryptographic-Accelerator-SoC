@@ -1,0 +1,17 @@
+OpenROAD unknown 
+Features included (+) or not (-): -GPU +GUI -Python
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+
+===== AVAILABLE DATABASE COMMANDS =====
+get_property : get_property
+get_db : 
+dbGet : 
+report_net : report_net
+get_nets : get_nets
+
+===== REPORT_NET HELP =====
+report_net [-scene scene] [-digits digits] net_path [> filename] [>> filename] 
+  Report the connections and capacitance of a net.
+  -scene  Restrict the command to one scene.
+  -digits  Number of digits to print after the decimal point.
